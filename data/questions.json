@@ -1,0 +1,2176 @@
+{
+  "meta": {
+    "game": "ANIMAL WORLD",
+    "version": "1.0.0",
+    "target_age": "5-7",
+    "instruction_language": "id",
+    "learning_language": "en",
+    "counts": {
+      "matching": 30,
+      "counting": 30,
+      "guessing": 30,
+      "memory": 20
+    }
+  },
+  "matching": [
+    {
+      "id": "match_001",
+      "category": "matching",
+      "difficulty": "easy",
+      "question": "Cocokkan gambar Kucing dengan nama Bahasa Inggris yang tepat (ronde 1).",
+      "options": [
+        "Cow",
+        "Duck",
+        "Cat"
+      ],
+      "answer": "Cat",
+      "asset_ref": "./assets/images/animals/animal_cat.png",
+      "audio_instruction": "./assets/audio/voices/voice_cat.wav",
+      "feedback_correct": "Hebat! Ini Cat.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_002",
+      "category": "matching",
+      "difficulty": "easy",
+      "question": "Cocokkan gambar Anjing dengan nama Bahasa Inggris yang tepat (ronde 1).",
+      "options": [
+        "Lion",
+        "Dog",
+        "Duck"
+      ],
+      "answer": "Dog",
+      "asset_ref": "./assets/images/animals/animal_dog.png",
+      "audio_instruction": "./assets/audio/voices/voice_dog.wav",
+      "feedback_correct": "Hebat! Ini Dog.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_003",
+      "category": "matching",
+      "difficulty": "easy",
+      "question": "Cocokkan gambar Sapi dengan nama Bahasa Inggris yang tepat (ronde 1).",
+      "options": [
+        "Cow",
+        "Lion",
+        "Elephant"
+      ],
+      "answer": "Cow",
+      "asset_ref": "./assets/images/animals/animal_cow.png",
+      "audio_instruction": "./assets/audio/voices/voice_cow.wav",
+      "feedback_correct": "Hebat! Ini Cow.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_004",
+      "category": "matching",
+      "difficulty": "easy",
+      "question": "Cocokkan gambar Bebek dengan nama Bahasa Inggris yang tepat (ronde 1).",
+      "options": [
+        "Elephant",
+        "Fish",
+        "Duck"
+      ],
+      "answer": "Duck",
+      "asset_ref": "./assets/images/animals/animal_duck.png",
+      "audio_instruction": "./assets/audio/voices/voice_duck.wav",
+      "feedback_correct": "Hebat! Ini Duck.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_005",
+      "category": "matching",
+      "difficulty": "easy",
+      "question": "Cocokkan gambar Singa dengan nama Bahasa Inggris yang tepat (ronde 1).",
+      "options": [
+        "Bird",
+        "Lion",
+        "Fish"
+      ],
+      "answer": "Lion",
+      "asset_ref": "./assets/images/animals/animal_lion.png",
+      "audio_instruction": "./assets/audio/voices/voice_lion.wav",
+      "feedback_correct": "Hebat! Ini Lion.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_006",
+      "category": "matching",
+      "difficulty": "easy",
+      "question": "Cocokkan gambar Gajah dengan nama Bahasa Inggris yang tepat (ronde 1).",
+      "options": [
+        "Elephant",
+        "Bird",
+        "Cat"
+      ],
+      "answer": "Elephant",
+      "asset_ref": "./assets/images/animals/animal_elephant.png",
+      "audio_instruction": "./assets/audio/voices/voice_elephant.wav",
+      "feedback_correct": "Hebat! Ini Elephant.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_007",
+      "category": "matching",
+      "difficulty": "easy",
+      "question": "Cocokkan gambar Ikan dengan nama Bahasa Inggris yang tepat (ronde 1).",
+      "options": [
+        "Cat",
+        "Dog",
+        "Fish"
+      ],
+      "answer": "Fish",
+      "asset_ref": "./assets/images/animals/animal_fish.png",
+      "audio_instruction": "./assets/audio/voices/voice_fish.wav",
+      "feedback_correct": "Hebat! Ini Fish.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_008",
+      "category": "matching",
+      "difficulty": "easy",
+      "question": "Cocokkan gambar Burung dengan nama Bahasa Inggris yang tepat (ronde 1).",
+      "options": [
+        "Cow",
+        "Bird",
+        "Dog"
+      ],
+      "answer": "Bird",
+      "asset_ref": "./assets/images/animals/animal_bird.png",
+      "audio_instruction": "./assets/audio/voices/voice_bird.wav",
+      "feedback_correct": "Hebat! Ini Bird.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_009",
+      "category": "matching",
+      "difficulty": "easy",
+      "question": "Cocokkan gambar Kucing dengan nama Bahasa Inggris yang tepat (ronde 2).",
+      "options": [
+        "Cat",
+        "Duck",
+        "Lion"
+      ],
+      "answer": "Cat",
+      "asset_ref": "./assets/images/animals/animal_cat.png",
+      "audio_instruction": "./assets/audio/voices/voice_cat.wav",
+      "feedback_correct": "Hebat! Ini Cat.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_010",
+      "category": "matching",
+      "difficulty": "easy",
+      "question": "Cocokkan gambar Anjing dengan nama Bahasa Inggris yang tepat (ronde 2).",
+      "options": [
+        "Lion",
+        "Elephant",
+        "Dog"
+      ],
+      "answer": "Dog",
+      "asset_ref": "./assets/images/animals/animal_dog.png",
+      "audio_instruction": "./assets/audio/voices/voice_dog.wav",
+      "feedback_correct": "Hebat! Ini Dog.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_011",
+      "category": "matching",
+      "difficulty": "medium",
+      "question": "Cocokkan gambar Sapi dengan nama Bahasa Inggris yang tepat (ronde 2).",
+      "options": [
+        "Bird",
+        "Cow",
+        "Elephant",
+        "Fish"
+      ],
+      "answer": "Cow",
+      "asset_ref": "./assets/images/animals/animal_cow.png",
+      "audio_instruction": "./assets/audio/voices/voice_cow.wav",
+      "feedback_correct": "Hebat! Ini Cow.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_012",
+      "category": "matching",
+      "difficulty": "medium",
+      "question": "Cocokkan gambar Bebek dengan nama Bahasa Inggris yang tepat (ronde 2).",
+      "options": [
+        "Duck",
+        "Fish",
+        "Bird",
+        "Cat"
+      ],
+      "answer": "Duck",
+      "asset_ref": "./assets/images/animals/animal_duck.png",
+      "audio_instruction": "./assets/audio/voices/voice_duck.wav",
+      "feedback_correct": "Hebat! Ini Duck.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_013",
+      "category": "matching",
+      "difficulty": "medium",
+      "question": "Cocokkan gambar Singa dengan nama Bahasa Inggris yang tepat (ronde 2).",
+      "options": [
+        "Bird",
+        "Cat",
+        "Dog",
+        "Lion"
+      ],
+      "answer": "Lion",
+      "asset_ref": "./assets/images/animals/animal_lion.png",
+      "audio_instruction": "./assets/audio/voices/voice_lion.wav",
+      "feedback_correct": "Hebat! Ini Lion.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_014",
+      "category": "matching",
+      "difficulty": "medium",
+      "question": "Cocokkan gambar Gajah dengan nama Bahasa Inggris yang tepat (ronde 2).",
+      "options": [
+        "Dog",
+        "Cow",
+        "Elephant",
+        "Cat"
+      ],
+      "answer": "Elephant",
+      "asset_ref": "./assets/images/animals/animal_elephant.png",
+      "audio_instruction": "./assets/audio/voices/voice_elephant.wav",
+      "feedback_correct": "Hebat! Ini Elephant.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_015",
+      "category": "matching",
+      "difficulty": "medium",
+      "question": "Cocokkan gambar Ikan dengan nama Bahasa Inggris yang tepat (ronde 2).",
+      "options": [
+        "Duck",
+        "Fish",
+        "Dog",
+        "Cow"
+      ],
+      "answer": "Fish",
+      "asset_ref": "./assets/images/animals/animal_fish.png",
+      "audio_instruction": "./assets/audio/voices/voice_fish.wav",
+      "feedback_correct": "Hebat! Ini Fish.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_016",
+      "category": "matching",
+      "difficulty": "medium",
+      "question": "Cocokkan gambar Burung dengan nama Bahasa Inggris yang tepat (ronde 2).",
+      "options": [
+        "Bird",
+        "Cow",
+        "Duck",
+        "Lion"
+      ],
+      "answer": "Bird",
+      "asset_ref": "./assets/images/animals/animal_bird.png",
+      "audio_instruction": "./assets/audio/voices/voice_bird.wav",
+      "feedback_correct": "Hebat! Ini Bird.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_017",
+      "category": "matching",
+      "difficulty": "medium",
+      "question": "Cocokkan gambar Kucing dengan nama Bahasa Inggris yang tepat (ronde 3).",
+      "options": [
+        "Lion",
+        "Elephant",
+        "Fish",
+        "Cat"
+      ],
+      "answer": "Cat",
+      "asset_ref": "./assets/images/animals/animal_cat.png",
+      "audio_instruction": "./assets/audio/voices/voice_cat.wav",
+      "feedback_correct": "Hebat! Ini Cat.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_018",
+      "category": "matching",
+      "difficulty": "medium",
+      "question": "Cocokkan gambar Anjing dengan nama Bahasa Inggris yang tepat (ronde 3).",
+      "options": [
+        "Fish",
+        "Bird",
+        "Dog",
+        "Elephant"
+      ],
+      "answer": "Dog",
+      "asset_ref": "./assets/images/animals/animal_dog.png",
+      "audio_instruction": "./assets/audio/voices/voice_dog.wav",
+      "feedback_correct": "Hebat! Ini Dog.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_019",
+      "category": "matching",
+      "difficulty": "medium",
+      "question": "Cocokkan gambar Sapi dengan nama Bahasa Inggris yang tepat (ronde 3).",
+      "options": [
+        "Cat",
+        "Cow",
+        "Fish",
+        "Bird"
+      ],
+      "answer": "Cow",
+      "asset_ref": "./assets/images/animals/animal_cow.png",
+      "audio_instruction": "./assets/audio/voices/voice_cow.wav",
+      "feedback_correct": "Hebat! Ini Cow.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_020",
+      "category": "matching",
+      "difficulty": "medium",
+      "question": "Cocokkan gambar Bebek dengan nama Bahasa Inggris yang tepat (ronde 3).",
+      "options": [
+        "Duck",
+        "Bird",
+        "Cat",
+        "Dog"
+      ],
+      "answer": "Duck",
+      "asset_ref": "./assets/images/animals/animal_duck.png",
+      "audio_instruction": "./assets/audio/voices/voice_duck.wav",
+      "feedback_correct": "Hebat! Ini Duck.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_021",
+      "category": "matching",
+      "difficulty": "hard",
+      "question": "Cocokkan gambar Singa dengan nama Bahasa Inggris yang tepat (ronde 3).",
+      "options": [
+        "Cow",
+        "Duck",
+        "Elephant",
+        "Lion",
+        "Cat",
+        "Dog"
+      ],
+      "answer": "Lion",
+      "asset_ref": "./assets/images/animals/animal_lion.png",
+      "audio_instruction": "./assets/audio/voices/voice_lion.wav",
+      "feedback_correct": "Hebat! Ini Lion.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_022",
+      "category": "matching",
+      "difficulty": "hard",
+      "question": "Cocokkan gambar Gajah dengan nama Bahasa Inggris yang tepat (ronde 3).",
+      "options": [
+        "Lion",
+        "Fish",
+        "Elephant",
+        "Dog",
+        "Cow",
+        "Duck"
+      ],
+      "answer": "Elephant",
+      "asset_ref": "./assets/images/animals/animal_elephant.png",
+      "audio_instruction": "./assets/audio/voices/voice_elephant.wav",
+      "feedback_correct": "Hebat! Ini Elephant.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_023",
+      "category": "matching",
+      "difficulty": "hard",
+      "question": "Cocokkan gambar Ikan dengan nama Bahasa Inggris yang tepat (ronde 3).",
+      "options": [
+        "Bird",
+        "Fish",
+        "Cow",
+        "Duck",
+        "Lion",
+        "Elephant"
+      ],
+      "answer": "Fish",
+      "asset_ref": "./assets/images/animals/animal_fish.png",
+      "audio_instruction": "./assets/audio/voices/voice_fish.wav",
+      "feedback_correct": "Hebat! Ini Fish.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_024",
+      "category": "matching",
+      "difficulty": "hard",
+      "question": "Cocokkan gambar Burung dengan nama Bahasa Inggris yang tepat (ronde 3).",
+      "options": [
+        "Bird",
+        "Duck",
+        "Lion",
+        "Elephant",
+        "Fish",
+        "Cat"
+      ],
+      "answer": "Bird",
+      "asset_ref": "./assets/images/animals/animal_bird.png",
+      "audio_instruction": "./assets/audio/voices/voice_bird.wav",
+      "feedback_correct": "Hebat! Ini Bird.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_025",
+      "category": "matching",
+      "difficulty": "hard",
+      "question": "Cocokkan gambar Kucing dengan nama Bahasa Inggris yang tepat (ronde 4).",
+      "options": [
+        "Elephant",
+        "Fish",
+        "Bird",
+        "Dog",
+        "Cow",
+        "Cat"
+      ],
+      "answer": "Cat",
+      "asset_ref": "./assets/images/animals/animal_cat.png",
+      "audio_instruction": "./assets/audio/voices/voice_cat.wav",
+      "feedback_correct": "Hebat! Ini Cat.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_026",
+      "category": "matching",
+      "difficulty": "hard",
+      "question": "Cocokkan gambar Anjing dengan nama Bahasa Inggris yang tepat (ronde 4).",
+      "options": [
+        "Bird",
+        "Cat",
+        "Cow",
+        "Duck",
+        "Dog",
+        "Fish"
+      ],
+      "answer": "Dog",
+      "asset_ref": "./assets/images/animals/animal_dog.png",
+      "audio_instruction": "./assets/audio/voices/voice_dog.wav",
+      "feedback_correct": "Hebat! Ini Dog.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_027",
+      "category": "matching",
+      "difficulty": "hard",
+      "question": "Cocokkan gambar Sapi dengan nama Bahasa Inggris yang tepat (ronde 4).",
+      "options": [
+        "Dog",
+        "Duck",
+        "Lion",
+        "Cow",
+        "Bird",
+        "Cat"
+      ],
+      "answer": "Cow",
+      "asset_ref": "./assets/images/animals/animal_cow.png",
+      "audio_instruction": "./assets/audio/voices/voice_cow.wav",
+      "feedback_correct": "Hebat! Ini Cow.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_028",
+      "category": "matching",
+      "difficulty": "hard",
+      "question": "Cocokkan gambar Bebek dengan nama Bahasa Inggris yang tepat (ronde 4).",
+      "options": [
+        "Lion",
+        "Elephant",
+        "Duck",
+        "Cat",
+        "Dog",
+        "Cow"
+      ],
+      "answer": "Duck",
+      "asset_ref": "./assets/images/animals/animal_duck.png",
+      "audio_instruction": "./assets/audio/voices/voice_duck.wav",
+      "feedback_correct": "Hebat! Ini Duck.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_029",
+      "category": "matching",
+      "difficulty": "hard",
+      "question": "Cocokkan gambar Singa dengan nama Bahasa Inggris yang tepat (ronde 4).",
+      "options": [
+        "Fish",
+        "Lion",
+        "Dog",
+        "Cow",
+        "Duck",
+        "Elephant"
+      ],
+      "answer": "Lion",
+      "asset_ref": "./assets/images/animals/animal_lion.png",
+      "audio_instruction": "./assets/audio/voices/voice_lion.wav",
+      "feedback_correct": "Hebat! Ini Lion.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    },
+    {
+      "id": "match_030",
+      "category": "matching",
+      "difficulty": "hard",
+      "question": "Cocokkan gambar Gajah dengan nama Bahasa Inggris yang tepat (ronde 4).",
+      "options": [
+        "Elephant",
+        "Cow",
+        "Duck",
+        "Lion",
+        "Fish",
+        "Bird"
+      ],
+      "answer": "Elephant",
+      "asset_ref": "./assets/images/animals/animal_elephant.png",
+      "audio_instruction": "./assets/audio/voices/voice_elephant.wav",
+      "feedback_correct": "Hebat! Ini Elephant.",
+      "feedback_wrong": "Belum tepat, coba perhatikan gambarnya lagi ya."
+    }
+  ],
+  "counting": [
+    {
+      "id": "count_001",
+      "category": "counting",
+      "difficulty": "easy",
+      "question": "Hitung ada berapa Kucing di layar (ronde 1)?",
+      "options": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "answer": 1,
+      "asset_ref": "./assets/images/animals/animal_cat.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 1 cat.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_002",
+      "category": "counting",
+      "difficulty": "easy",
+      "question": "Hitung ada berapa Anjing di layar (ronde 1)?",
+      "options": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "answer": 3,
+      "asset_ref": "./assets/images/animals/animal_dog.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 3 dog.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_003",
+      "category": "counting",
+      "difficulty": "easy",
+      "question": "Hitung ada berapa Sapi di layar (ronde 1)?",
+      "options": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "answer": 2,
+      "asset_ref": "./assets/images/animals/animal_cow.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 2 cow.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_004",
+      "category": "counting",
+      "difficulty": "easy",
+      "question": "Hitung ada berapa Bebek di layar (ronde 1)?",
+      "options": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "answer": 1,
+      "asset_ref": "./assets/images/animals/animal_duck.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 1 duck.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_005",
+      "category": "counting",
+      "difficulty": "easy",
+      "question": "Hitung ada berapa Singa di layar (ronde 1)?",
+      "options": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "answer": 3,
+      "asset_ref": "./assets/images/animals/animal_lion.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 3 lion.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_006",
+      "category": "counting",
+      "difficulty": "easy",
+      "question": "Hitung ada berapa Gajah di layar (ronde 1)?",
+      "options": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "answer": 2,
+      "asset_ref": "./assets/images/animals/animal_elephant.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 2 elephant.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_007",
+      "category": "counting",
+      "difficulty": "easy",
+      "question": "Hitung ada berapa Ikan di layar (ronde 1)?",
+      "options": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "answer": 1,
+      "asset_ref": "./assets/images/animals/animal_fish.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 1 fish.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_008",
+      "category": "counting",
+      "difficulty": "easy",
+      "question": "Hitung ada berapa Burung di layar (ronde 1)?",
+      "options": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "answer": 3,
+      "asset_ref": "./assets/images/animals/animal_bird.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 3 bird.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_009",
+      "category": "counting",
+      "difficulty": "easy",
+      "question": "Hitung ada berapa Kucing di layar (ronde 2)?",
+      "options": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "answer": 2,
+      "asset_ref": "./assets/images/animals/animal_cat.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 2 cat.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_010",
+      "category": "counting",
+      "difficulty": "easy",
+      "question": "Hitung ada berapa Anjing di layar (ronde 2)?",
+      "options": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "answer": 1,
+      "asset_ref": "./assets/images/animals/animal_dog.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 1 dog.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_011",
+      "category": "counting",
+      "difficulty": "medium",
+      "question": "Hitung ada berapa Sapi di layar (ronde 2)?",
+      "options": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "answer": 6,
+      "asset_ref": "./assets/images/animals/animal_cow.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 6 cow.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_012",
+      "category": "counting",
+      "difficulty": "medium",
+      "question": "Hitung ada berapa Bebek di layar (ronde 2)?",
+      "options": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "answer": 5,
+      "asset_ref": "./assets/images/animals/animal_duck.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 5 duck.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_013",
+      "category": "counting",
+      "difficulty": "medium",
+      "question": "Hitung ada berapa Singa di layar (ronde 2)?",
+      "options": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "answer": 4,
+      "asset_ref": "./assets/images/animals/animal_lion.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 4 lion.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_014",
+      "category": "counting",
+      "difficulty": "medium",
+      "question": "Hitung ada berapa Gajah di layar (ronde 2)?",
+      "options": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "answer": 7,
+      "asset_ref": "./assets/images/animals/animal_elephant.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 7 elephant.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_015",
+      "category": "counting",
+      "difficulty": "medium",
+      "question": "Hitung ada berapa Ikan di layar (ronde 2)?",
+      "options": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "answer": 6,
+      "asset_ref": "./assets/images/animals/animal_fish.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 6 fish.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_016",
+      "category": "counting",
+      "difficulty": "medium",
+      "question": "Hitung ada berapa Burung di layar (ronde 2)?",
+      "options": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "answer": 5,
+      "asset_ref": "./assets/images/animals/animal_bird.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 5 bird.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_017",
+      "category": "counting",
+      "difficulty": "medium",
+      "question": "Hitung ada berapa Kucing di layar (ronde 3)?",
+      "options": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "answer": 4,
+      "asset_ref": "./assets/images/animals/animal_cat.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 4 cat.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_018",
+      "category": "counting",
+      "difficulty": "medium",
+      "question": "Hitung ada berapa Anjing di layar (ronde 3)?",
+      "options": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "answer": 7,
+      "asset_ref": "./assets/images/animals/animal_dog.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 7 dog.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_019",
+      "category": "counting",
+      "difficulty": "medium",
+      "question": "Hitung ada berapa Sapi di layar (ronde 3)?",
+      "options": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "answer": 6,
+      "asset_ref": "./assets/images/animals/animal_cow.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 6 cow.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_020",
+      "category": "counting",
+      "difficulty": "medium",
+      "question": "Hitung ada berapa Bebek di layar (ronde 3)?",
+      "options": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "answer": 5,
+      "asset_ref": "./assets/images/animals/animal_duck.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 5 duck.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_021",
+      "category": "counting",
+      "difficulty": "hard",
+      "question": "Hitung ada berapa Singa di layar (ronde 3)?",
+      "options": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "answer": 7,
+      "asset_ref": "./assets/images/animals/animal_lion.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 7 lion.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_022",
+      "category": "counting",
+      "difficulty": "hard",
+      "question": "Hitung ada berapa Gajah di layar (ronde 3)?",
+      "options": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "answer": 10,
+      "asset_ref": "./assets/images/animals/animal_elephant.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 10 elephant.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_023",
+      "category": "counting",
+      "difficulty": "hard",
+      "question": "Hitung ada berapa Ikan di layar (ronde 3)?",
+      "options": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "answer": 9,
+      "asset_ref": "./assets/images/animals/animal_fish.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 9 fish.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_024",
+      "category": "counting",
+      "difficulty": "hard",
+      "question": "Hitung ada berapa Burung di layar (ronde 3)?",
+      "options": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "answer": 8,
+      "asset_ref": "./assets/images/animals/animal_bird.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 8 bird.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_025",
+      "category": "counting",
+      "difficulty": "hard",
+      "question": "Hitung ada berapa Kucing di layar (ronde 4)?",
+      "options": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "answer": 7,
+      "asset_ref": "./assets/images/animals/animal_cat.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 7 cat.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_026",
+      "category": "counting",
+      "difficulty": "hard",
+      "question": "Hitung ada berapa Anjing di layar (ronde 4)?",
+      "options": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "answer": 10,
+      "asset_ref": "./assets/images/animals/animal_dog.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 10 dog.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_027",
+      "category": "counting",
+      "difficulty": "hard",
+      "question": "Hitung ada berapa Sapi di layar (ronde 4)?",
+      "options": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "answer": 9,
+      "asset_ref": "./assets/images/animals/animal_cow.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 9 cow.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_028",
+      "category": "counting",
+      "difficulty": "hard",
+      "question": "Hitung ada berapa Bebek di layar (ronde 4)?",
+      "options": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "answer": 8,
+      "asset_ref": "./assets/images/animals/animal_duck.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 8 duck.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_029",
+      "category": "counting",
+      "difficulty": "hard",
+      "question": "Hitung ada berapa Singa di layar (ronde 4)?",
+      "options": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "answer": 7,
+      "asset_ref": "./assets/images/animals/animal_lion.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 7 lion.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    },
+    {
+      "id": "count_030",
+      "category": "counting",
+      "difficulty": "hard",
+      "question": "Hitung ada berapa Gajah di layar (ronde 4)?",
+      "options": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "answer": 10,
+      "asset_ref": "./assets/images/animals/animal_elephant.png",
+      "audio_instruction": "./assets/audio/voices/voice_num_1_to_10.wav",
+      "feedback_correct": "Tepat! Ada 10 elephant.",
+      "feedback_wrong": "Yuk hitung pelan-pelan lagi dari satu."
+    }
+  ],
+  "guessing": [
+    {
+      "id": "guess_001",
+      "category": "guessing",
+      "difficulty": "easy",
+      "question": "Dengarkan suara lalu pilih hewan Cat (petunjuk visual #1).",
+      "options": [
+        "cat",
+        "lion",
+        "elephant"
+      ],
+      "answer": "cat",
+      "asset_ref": "./assets/images/animals/animal_cat.png",
+      "audio_instruction": "./assets/audio/voices/voice_cat.wav",
+      "feedback_correct": "Benar! This is a Cat.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_002",
+      "category": "guessing",
+      "difficulty": "easy",
+      "question": "Dengarkan suara lalu pilih hewan Dog (petunjuk visual #1).",
+      "options": [
+        "elephant",
+        "fish",
+        "dog"
+      ],
+      "answer": "dog",
+      "asset_ref": "./assets/images/animals/animal_dog.png",
+      "audio_instruction": "./assets/audio/voices/voice_dog.wav",
+      "feedback_correct": "Benar! This is a Dog.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_003",
+      "category": "guessing",
+      "difficulty": "easy",
+      "question": "Dengarkan suara lalu pilih hewan Cow (petunjuk visual #1).",
+      "options": [
+        "bird",
+        "cow",
+        "fish"
+      ],
+      "answer": "cow",
+      "asset_ref": "./assets/images/animals/animal_cow.png",
+      "audio_instruction": "./assets/audio/voices/voice_cow.wav",
+      "feedback_correct": "Benar! This is a Cow.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_004",
+      "category": "guessing",
+      "difficulty": "easy",
+      "question": "Dengarkan suara lalu pilih hewan Duck (petunjuk visual #1).",
+      "options": [
+        "duck",
+        "bird",
+        "cat"
+      ],
+      "answer": "duck",
+      "asset_ref": "./assets/images/animals/animal_duck.png",
+      "audio_instruction": "./assets/audio/voices/voice_duck.wav",
+      "feedback_correct": "Benar! This is a Duck.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_005",
+      "category": "guessing",
+      "difficulty": "easy",
+      "question": "Dengarkan suara lalu pilih hewan Lion (petunjuk visual #1).",
+      "options": [
+        "cat",
+        "dog",
+        "lion"
+      ],
+      "answer": "lion",
+      "asset_ref": "./assets/images/animals/animal_lion.png",
+      "audio_instruction": "./assets/audio/voices/voice_lion.wav",
+      "feedback_correct": "Benar! This is a Lion.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_006",
+      "category": "guessing",
+      "difficulty": "easy",
+      "question": "Dengarkan suara lalu pilih hewan Elephant (petunjuk visual #1).",
+      "options": [
+        "cow",
+        "elephant",
+        "dog"
+      ],
+      "answer": "elephant",
+      "asset_ref": "./assets/images/animals/animal_elephant.png",
+      "audio_instruction": "./assets/audio/voices/voice_elephant.wav",
+      "feedback_correct": "Benar! This is a Elephant.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_007",
+      "category": "guessing",
+      "difficulty": "easy",
+      "question": "Dengarkan suara lalu pilih hewan Fish (petunjuk visual #1).",
+      "options": [
+        "fish",
+        "cow",
+        "duck"
+      ],
+      "answer": "fish",
+      "asset_ref": "./assets/images/animals/animal_fish.png",
+      "audio_instruction": "./assets/audio/voices/voice_fish.wav",
+      "feedback_correct": "Benar! This is a Fish.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_008",
+      "category": "guessing",
+      "difficulty": "easy",
+      "question": "Dengarkan suara lalu pilih hewan Bird (petunjuk visual #1).",
+      "options": [
+        "duck",
+        "lion",
+        "bird"
+      ],
+      "answer": "bird",
+      "asset_ref": "./assets/images/animals/animal_bird.png",
+      "audio_instruction": "./assets/audio/voices/voice_bird.wav",
+      "feedback_correct": "Benar! This is a Bird.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_009",
+      "category": "guessing",
+      "difficulty": "easy",
+      "question": "Dengarkan suara lalu pilih hewan Cat (petunjuk visual #2).",
+      "options": [
+        "fish",
+        "cat",
+        "elephant"
+      ],
+      "answer": "cat",
+      "asset_ref": "./assets/images/animals/animal_cat.png",
+      "audio_instruction": "./assets/audio/voices/voice_cat.wav",
+      "feedback_correct": "Benar! This is a Cat.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_010",
+      "category": "guessing",
+      "difficulty": "easy",
+      "question": "Dengarkan suara lalu pilih hewan Dog (petunjuk visual #2).",
+      "options": [
+        "dog",
+        "fish",
+        "bird"
+      ],
+      "answer": "dog",
+      "asset_ref": "./assets/images/animals/animal_dog.png",
+      "audio_instruction": "./assets/audio/voices/voice_dog.wav",
+      "feedback_correct": "Benar! This is a Dog.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_011",
+      "category": "guessing",
+      "difficulty": "medium",
+      "question": "Dengarkan suara lalu pilih hewan Cow (petunjuk audio #2).",
+      "options": [
+        "bird",
+        "cat",
+        "dog",
+        "cow"
+      ],
+      "answer": "cow",
+      "asset_ref": "./assets/images/animals/animal_cow.png",
+      "audio_instruction": "./assets/audio/voices/voice_cow.wav",
+      "feedback_correct": "Benar! This is a Cow.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_012",
+      "category": "guessing",
+      "difficulty": "medium",
+      "question": "Dengarkan suara lalu pilih hewan Duck (petunjuk audio #2).",
+      "options": [
+        "dog",
+        "cow",
+        "duck",
+        "cat"
+      ],
+      "answer": "duck",
+      "asset_ref": "./assets/images/animals/animal_duck.png",
+      "audio_instruction": "./assets/audio/voices/voice_duck.wav",
+      "feedback_correct": "Benar! This is a Duck.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_013",
+      "category": "guessing",
+      "difficulty": "medium",
+      "question": "Dengarkan suara lalu pilih hewan Lion (petunjuk audio #2).",
+      "options": [
+        "duck",
+        "lion",
+        "dog",
+        "cow"
+      ],
+      "answer": "lion",
+      "asset_ref": "./assets/images/animals/animal_lion.png",
+      "audio_instruction": "./assets/audio/voices/voice_lion.wav",
+      "feedback_correct": "Benar! This is a Lion.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_014",
+      "category": "guessing",
+      "difficulty": "medium",
+      "question": "Dengarkan suara lalu pilih hewan Elephant (petunjuk audio #2).",
+      "options": [
+        "elephant",
+        "cow",
+        "duck",
+        "lion"
+      ],
+      "answer": "elephant",
+      "asset_ref": "./assets/images/animals/animal_elephant.png",
+      "audio_instruction": "./assets/audio/voices/voice_elephant.wav",
+      "feedback_correct": "Benar! This is a Elephant.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_015",
+      "category": "guessing",
+      "difficulty": "medium",
+      "question": "Dengarkan suara lalu pilih hewan Fish (petunjuk audio #2).",
+      "options": [
+        "duck",
+        "lion",
+        "elephant",
+        "fish"
+      ],
+      "answer": "fish",
+      "asset_ref": "./assets/images/animals/animal_fish.png",
+      "audio_instruction": "./assets/audio/voices/voice_fish.wav",
+      "feedback_correct": "Benar! This is a Fish.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_016",
+      "category": "guessing",
+      "difficulty": "medium",
+      "question": "Dengarkan suara lalu pilih hewan Bird (petunjuk audio #2).",
+      "options": [
+        "elephant",
+        "fish",
+        "bird",
+        "lion"
+      ],
+      "answer": "bird",
+      "asset_ref": "./assets/images/animals/animal_bird.png",
+      "audio_instruction": "./assets/audio/voices/voice_bird.wav",
+      "feedback_correct": "Benar! This is a Bird.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_017",
+      "category": "guessing",
+      "difficulty": "medium",
+      "question": "Dengarkan suara lalu pilih hewan Cat (petunjuk audio #3).",
+      "options": [
+        "dog",
+        "cat",
+        "fish",
+        "bird"
+      ],
+      "answer": "cat",
+      "asset_ref": "./assets/images/animals/animal_cat.png",
+      "audio_instruction": "./assets/audio/voices/voice_cat.wav",
+      "feedback_correct": "Benar! This is a Cat.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_018",
+      "category": "guessing",
+      "difficulty": "medium",
+      "question": "Dengarkan suara lalu pilih hewan Dog (petunjuk audio #3).",
+      "options": [
+        "dog",
+        "bird",
+        "cat",
+        "cow"
+      ],
+      "answer": "dog",
+      "asset_ref": "./assets/images/animals/animal_dog.png",
+      "audio_instruction": "./assets/audio/voices/voice_dog.wav",
+      "feedback_correct": "Benar! This is a Dog.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_019",
+      "category": "guessing",
+      "difficulty": "medium",
+      "question": "Dengarkan suara lalu pilih hewan Cow (petunjuk audio #3).",
+      "options": [
+        "cat",
+        "dog",
+        "duck",
+        "cow"
+      ],
+      "answer": "cow",
+      "asset_ref": "./assets/images/animals/animal_cow.png",
+      "audio_instruction": "./assets/audio/voices/voice_cow.wav",
+      "feedback_correct": "Benar! This is a Cow.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_020",
+      "category": "guessing",
+      "difficulty": "medium",
+      "question": "Dengarkan suara lalu pilih hewan Duck (petunjuk audio #3).",
+      "options": [
+        "cow",
+        "lion",
+        "duck",
+        "dog"
+      ],
+      "answer": "duck",
+      "asset_ref": "./assets/images/animals/animal_duck.png",
+      "audio_instruction": "./assets/audio/voices/voice_duck.wav",
+      "feedback_correct": "Benar! This is a Duck.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_021",
+      "category": "guessing",
+      "difficulty": "hard",
+      "question": "Dengarkan suara lalu pilih hewan Lion (petunjuk silhouette #3).",
+      "options": [
+        "elephant",
+        "lion",
+        "cow",
+        "duck"
+      ],
+      "answer": "lion",
+      "asset_ref": "./assets/images/animals/animal_lion.png",
+      "audio_instruction": "./assets/audio/voices/voice_lion.wav",
+      "feedback_correct": "Benar! This is a Lion.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_022",
+      "category": "guessing",
+      "difficulty": "hard",
+      "question": "Dengarkan suara lalu pilih hewan Elephant (petunjuk silhouette #3).",
+      "options": [
+        "elephant",
+        "duck",
+        "lion",
+        "fish"
+      ],
+      "answer": "elephant",
+      "asset_ref": "./assets/images/animals/animal_elephant.png",
+      "audio_instruction": "./assets/audio/voices/voice_elephant.wav",
+      "feedback_correct": "Benar! This is a Elephant.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_023",
+      "category": "guessing",
+      "difficulty": "hard",
+      "question": "Dengarkan suara lalu pilih hewan Fish (petunjuk silhouette #3).",
+      "options": [
+        "lion",
+        "elephant",
+        "bird",
+        "fish"
+      ],
+      "answer": "fish",
+      "asset_ref": "./assets/images/animals/animal_fish.png",
+      "audio_instruction": "./assets/audio/voices/voice_fish.wav",
+      "feedback_correct": "Benar! This is a Fish.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_024",
+      "category": "guessing",
+      "difficulty": "hard",
+      "question": "Dengarkan suara lalu pilih hewan Bird (petunjuk silhouette #3).",
+      "options": [
+        "fish",
+        "cat",
+        "bird",
+        "elephant"
+      ],
+      "answer": "bird",
+      "asset_ref": "./assets/images/animals/animal_bird.png",
+      "audio_instruction": "./assets/audio/voices/voice_bird.wav",
+      "feedback_correct": "Benar! This is a Bird.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_025",
+      "category": "guessing",
+      "difficulty": "hard",
+      "question": "Dengarkan suara lalu pilih hewan Cat (petunjuk silhouette #4).",
+      "options": [
+        "cow",
+        "cat",
+        "bird",
+        "dog"
+      ],
+      "answer": "cat",
+      "asset_ref": "./assets/images/animals/animal_cat.png",
+      "audio_instruction": "./assets/audio/voices/voice_cat.wav",
+      "feedback_correct": "Benar! This is a Cat.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_026",
+      "category": "guessing",
+      "difficulty": "hard",
+      "question": "Dengarkan suara lalu pilih hewan Dog (petunjuk silhouette #4).",
+      "options": [
+        "dog",
+        "cat",
+        "cow",
+        "duck"
+      ],
+      "answer": "dog",
+      "asset_ref": "./assets/images/animals/animal_dog.png",
+      "audio_instruction": "./assets/audio/voices/voice_dog.wav",
+      "feedback_correct": "Benar! This is a Dog.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_027",
+      "category": "guessing",
+      "difficulty": "hard",
+      "question": "Dengarkan suara lalu pilih hewan Cow (petunjuk silhouette #4).",
+      "options": [
+        "dog",
+        "duck",
+        "lion",
+        "cow"
+      ],
+      "answer": "cow",
+      "asset_ref": "./assets/images/animals/animal_cow.png",
+      "audio_instruction": "./assets/audio/voices/voice_cow.wav",
+      "feedback_correct": "Benar! This is a Cow.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_028",
+      "category": "guessing",
+      "difficulty": "hard",
+      "question": "Dengarkan suara lalu pilih hewan Duck (petunjuk silhouette #4).",
+      "options": [
+        "lion",
+        "elephant",
+        "duck",
+        "cow"
+      ],
+      "answer": "duck",
+      "asset_ref": "./assets/images/animals/animal_duck.png",
+      "audio_instruction": "./assets/audio/voices/voice_duck.wav",
+      "feedback_correct": "Benar! This is a Duck.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_029",
+      "category": "guessing",
+      "difficulty": "hard",
+      "question": "Dengarkan suara lalu pilih hewan Lion (petunjuk silhouette #4).",
+      "options": [
+        "fish",
+        "lion",
+        "duck",
+        "elephant"
+      ],
+      "answer": "lion",
+      "asset_ref": "./assets/images/animals/animal_lion.png",
+      "audio_instruction": "./assets/audio/voices/voice_lion.wav",
+      "feedback_correct": "Benar! This is a Lion.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    },
+    {
+      "id": "guess_030",
+      "category": "guessing",
+      "difficulty": "hard",
+      "question": "Dengarkan suara lalu pilih hewan Elephant (petunjuk silhouette #4).",
+      "options": [
+        "elephant",
+        "lion",
+        "fish",
+        "bird"
+      ],
+      "answer": "elephant",
+      "asset_ref": "./assets/images/animals/animal_elephant.png",
+      "audio_instruction": "./assets/audio/voices/voice_elephant.wav",
+      "feedback_correct": "Benar! This is a Elephant.",
+      "feedback_wrong": "Bukan yang itu, dengarkan lagi suaranya ya."
+    }
+  ],
+  "memory": [
+    {
+      "id": "memory_001",
+      "category": "memory",
+      "difficulty": "easy",
+      "question": "Temukan 2 pasangan kartu hewan yang sama (set #1).",
+      "options": [
+        "cat",
+        "dog"
+      ],
+      "answer": [
+        "cat",
+        "dog"
+      ],
+      "grid": {
+        "pairs": 2,
+        "cols": 2,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_cat.png",
+        "./assets/images/animals/animal_dog.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_cat.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_002",
+      "category": "memory",
+      "difficulty": "easy",
+      "question": "Temukan 2 pasangan kartu hewan yang sama (set #2).",
+      "options": [
+        "dog",
+        "cow"
+      ],
+      "answer": [
+        "dog",
+        "cow"
+      ],
+      "grid": {
+        "pairs": 2,
+        "cols": 2,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_dog.png",
+        "./assets/images/animals/animal_cow.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_dog.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_003",
+      "category": "memory",
+      "difficulty": "easy",
+      "question": "Temukan 2 pasangan kartu hewan yang sama (set #3).",
+      "options": [
+        "cow",
+        "duck"
+      ],
+      "answer": [
+        "cow",
+        "duck"
+      ],
+      "grid": {
+        "pairs": 2,
+        "cols": 2,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_cow.png",
+        "./assets/images/animals/animal_duck.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_cow.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_004",
+      "category": "memory",
+      "difficulty": "easy",
+      "question": "Temukan 2 pasangan kartu hewan yang sama (set #4).",
+      "options": [
+        "duck",
+        "lion"
+      ],
+      "answer": [
+        "duck",
+        "lion"
+      ],
+      "grid": {
+        "pairs": 2,
+        "cols": 2,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_duck.png",
+        "./assets/images/animals/animal_lion.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_duck.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_005",
+      "category": "memory",
+      "difficulty": "easy",
+      "question": "Temukan 2 pasangan kartu hewan yang sama (set #5).",
+      "options": [
+        "lion",
+        "elephant"
+      ],
+      "answer": [
+        "lion",
+        "elephant"
+      ],
+      "grid": {
+        "pairs": 2,
+        "cols": 2,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_lion.png",
+        "./assets/images/animals/animal_elephant.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_lion.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_006",
+      "category": "memory",
+      "difficulty": "easy",
+      "question": "Temukan 2 pasangan kartu hewan yang sama (set #6).",
+      "options": [
+        "elephant",
+        "fish"
+      ],
+      "answer": [
+        "elephant",
+        "fish"
+      ],
+      "grid": {
+        "pairs": 2,
+        "cols": 2,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_elephant.png",
+        "./assets/images/animals/animal_fish.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_elephant.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_007",
+      "category": "memory",
+      "difficulty": "easy",
+      "question": "Temukan 2 pasangan kartu hewan yang sama (set #7).",
+      "options": [
+        "fish",
+        "bird"
+      ],
+      "answer": [
+        "fish",
+        "bird"
+      ],
+      "grid": {
+        "pairs": 2,
+        "cols": 2,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_fish.png",
+        "./assets/images/animals/animal_bird.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_fish.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_008",
+      "category": "memory",
+      "difficulty": "medium",
+      "question": "Temukan 3 pasangan kartu hewan yang sama (set #8).",
+      "options": [
+        "bird",
+        "cat",
+        "dog"
+      ],
+      "answer": [
+        "bird",
+        "cat",
+        "dog"
+      ],
+      "grid": {
+        "pairs": 3,
+        "cols": 3,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_bird.png",
+        "./assets/images/animals/animal_cat.png",
+        "./assets/images/animals/animal_dog.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_bird.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_009",
+      "category": "memory",
+      "difficulty": "medium",
+      "question": "Temukan 3 pasangan kartu hewan yang sama (set #9).",
+      "options": [
+        "cat",
+        "dog",
+        "cow"
+      ],
+      "answer": [
+        "cat",
+        "dog",
+        "cow"
+      ],
+      "grid": {
+        "pairs": 3,
+        "cols": 3,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_cat.png",
+        "./assets/images/animals/animal_dog.png",
+        "./assets/images/animals/animal_cow.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_cat.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_010",
+      "category": "memory",
+      "difficulty": "medium",
+      "question": "Temukan 3 pasangan kartu hewan yang sama (set #10).",
+      "options": [
+        "dog",
+        "cow",
+        "duck"
+      ],
+      "answer": [
+        "dog",
+        "cow",
+        "duck"
+      ],
+      "grid": {
+        "pairs": 3,
+        "cols": 3,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_dog.png",
+        "./assets/images/animals/animal_cow.png",
+        "./assets/images/animals/animal_duck.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_dog.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_011",
+      "category": "memory",
+      "difficulty": "medium",
+      "question": "Temukan 3 pasangan kartu hewan yang sama (set #11).",
+      "options": [
+        "cow",
+        "duck",
+        "lion"
+      ],
+      "answer": [
+        "cow",
+        "duck",
+        "lion"
+      ],
+      "grid": {
+        "pairs": 3,
+        "cols": 3,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_cow.png",
+        "./assets/images/animals/animal_duck.png",
+        "./assets/images/animals/animal_lion.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_cow.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_012",
+      "category": "memory",
+      "difficulty": "medium",
+      "question": "Temukan 3 pasangan kartu hewan yang sama (set #12).",
+      "options": [
+        "duck",
+        "lion",
+        "elephant"
+      ],
+      "answer": [
+        "duck",
+        "lion",
+        "elephant"
+      ],
+      "grid": {
+        "pairs": 3,
+        "cols": 3,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_duck.png",
+        "./assets/images/animals/animal_lion.png",
+        "./assets/images/animals/animal_elephant.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_duck.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_013",
+      "category": "memory",
+      "difficulty": "medium",
+      "question": "Temukan 3 pasangan kartu hewan yang sama (set #13).",
+      "options": [
+        "lion",
+        "elephant",
+        "fish"
+      ],
+      "answer": [
+        "lion",
+        "elephant",
+        "fish"
+      ],
+      "grid": {
+        "pairs": 3,
+        "cols": 3,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_lion.png",
+        "./assets/images/animals/animal_elephant.png",
+        "./assets/images/animals/animal_fish.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_lion.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_014",
+      "category": "memory",
+      "difficulty": "medium",
+      "question": "Temukan 3 pasangan kartu hewan yang sama (set #14).",
+      "options": [
+        "elephant",
+        "fish",
+        "bird"
+      ],
+      "answer": [
+        "elephant",
+        "fish",
+        "bird"
+      ],
+      "grid": {
+        "pairs": 3,
+        "cols": 3,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_elephant.png",
+        "./assets/images/animals/animal_fish.png",
+        "./assets/images/animals/animal_bird.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_elephant.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_015",
+      "category": "memory",
+      "difficulty": "hard",
+      "question": "Temukan 6 pasangan kartu hewan yang sama (set #15).",
+      "options": [
+        "fish",
+        "bird",
+        "cat",
+        "dog",
+        "cow",
+        "duck"
+      ],
+      "answer": [
+        "fish",
+        "bird",
+        "cat",
+        "dog",
+        "cow",
+        "duck"
+      ],
+      "grid": {
+        "pairs": 6,
+        "cols": 4,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_fish.png",
+        "./assets/images/animals/animal_bird.png",
+        "./assets/images/animals/animal_cat.png",
+        "./assets/images/animals/animal_dog.png",
+        "./assets/images/animals/animal_cow.png",
+        "./assets/images/animals/animal_duck.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_fish.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_016",
+      "category": "memory",
+      "difficulty": "hard",
+      "question": "Temukan 6 pasangan kartu hewan yang sama (set #16).",
+      "options": [
+        "bird",
+        "cat",
+        "dog",
+        "cow",
+        "duck",
+        "lion"
+      ],
+      "answer": [
+        "bird",
+        "cat",
+        "dog",
+        "cow",
+        "duck",
+        "lion"
+      ],
+      "grid": {
+        "pairs": 6,
+        "cols": 4,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_bird.png",
+        "./assets/images/animals/animal_cat.png",
+        "./assets/images/animals/animal_dog.png",
+        "./assets/images/animals/animal_cow.png",
+        "./assets/images/animals/animal_duck.png",
+        "./assets/images/animals/animal_lion.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_bird.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_017",
+      "category": "memory",
+      "difficulty": "hard",
+      "question": "Temukan 6 pasangan kartu hewan yang sama (set #17).",
+      "options": [
+        "cat",
+        "dog",
+        "cow",
+        "duck",
+        "lion",
+        "elephant"
+      ],
+      "answer": [
+        "cat",
+        "dog",
+        "cow",
+        "duck",
+        "lion",
+        "elephant"
+      ],
+      "grid": {
+        "pairs": 6,
+        "cols": 4,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_cat.png",
+        "./assets/images/animals/animal_dog.png",
+        "./assets/images/animals/animal_cow.png",
+        "./assets/images/animals/animal_duck.png",
+        "./assets/images/animals/animal_lion.png",
+        "./assets/images/animals/animal_elephant.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_cat.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_018",
+      "category": "memory",
+      "difficulty": "hard",
+      "question": "Temukan 6 pasangan kartu hewan yang sama (set #18).",
+      "options": [
+        "dog",
+        "cow",
+        "duck",
+        "lion",
+        "elephant",
+        "fish"
+      ],
+      "answer": [
+        "dog",
+        "cow",
+        "duck",
+        "lion",
+        "elephant",
+        "fish"
+      ],
+      "grid": {
+        "pairs": 6,
+        "cols": 4,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_dog.png",
+        "./assets/images/animals/animal_cow.png",
+        "./assets/images/animals/animal_duck.png",
+        "./assets/images/animals/animal_lion.png",
+        "./assets/images/animals/animal_elephant.png",
+        "./assets/images/animals/animal_fish.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_dog.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_019",
+      "category": "memory",
+      "difficulty": "hard",
+      "question": "Temukan 6 pasangan kartu hewan yang sama (set #19).",
+      "options": [
+        "cow",
+        "duck",
+        "lion",
+        "elephant",
+        "fish",
+        "bird"
+      ],
+      "answer": [
+        "cow",
+        "duck",
+        "lion",
+        "elephant",
+        "fish",
+        "bird"
+      ],
+      "grid": {
+        "pairs": 6,
+        "cols": 4,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_cow.png",
+        "./assets/images/animals/animal_duck.png",
+        "./assets/images/animals/animal_lion.png",
+        "./assets/images/animals/animal_elephant.png",
+        "./assets/images/animals/animal_fish.png",
+        "./assets/images/animals/animal_bird.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_cow.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    },
+    {
+      "id": "memory_020",
+      "category": "memory",
+      "difficulty": "hard",
+      "question": "Temukan 6 pasangan kartu hewan yang sama (set #20).",
+      "options": [
+        "duck",
+        "lion",
+        "elephant",
+        "fish",
+        "bird",
+        "cat"
+      ],
+      "answer": [
+        "duck",
+        "lion",
+        "elephant",
+        "fish",
+        "bird",
+        "cat"
+      ],
+      "grid": {
+        "pairs": 6,
+        "cols": 4,
+        "card_back": "./assets/images/ui/ui_card_back.png"
+      },
+      "asset_ref": [
+        "./assets/images/animals/animal_duck.png",
+        "./assets/images/animals/animal_lion.png",
+        "./assets/images/animals/animal_elephant.png",
+        "./assets/images/animals/animal_fish.png",
+        "./assets/images/animals/animal_bird.png",
+        "./assets/images/animals/animal_cat.png"
+      ],
+      "audio_instruction": "./assets/audio/voices/voice_duck.wav",
+      "feedback_correct": "Keren! Semua pasangan sudah ketemu.",
+      "feedback_wrong": "Belum cocok, ingat posisi kartunya dan coba lagi."
+    }
+  ]
+}

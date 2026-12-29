@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANIMAL WORLD – Belajar Bahasa Inggris &amp; Berhitung</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header id="top-hud" class="top-hud" aria-label="Status Pemain">
+      <div class="hud-brand">
+        <button type="button" id="btn-home" class="btn-icon" aria-label="Kembali ke Main Menu">&#127968;</button>
+        <span class="brand-title">ANIMAL WORLD</span>
+      </div>
+      <div class="hud-stats">
+        <div class="stat-pill" title="Total Bintang">&#11088; <span id="hud-stars">0</span></div>
+        <div class="stat-pill" title="Total Koin">&#129689; <span id="hud-coins">0</span></div>
+        <div class="stat-pill" title="Koleksi Hewan">&#128062; <span id="hud-collection">0/8</span></div>
+        <button type="button" id="btn-audio-toggle" class="btn-icon" aria-label="Toggle Audio">&#128266;</button>
+        <button type="button" id="btn-nav-collection" class="btn-pill">Koleksi</button>
+        <button type="button" id="btn-nav-progress" class="btn-pill">Progres</button>
+      </div>
+    </header>
+
+    <main id="screen-container" class="screen-container" tabindex="-1">
+      <section id="screen-menu" class="screen active" aria-labelledby="menu-heading">
+        <h1 id="menu-heading" class="screen-title">Pilih Permainan</h1>
+        <div class="menu-grid">
+          <button type="button" class="game-card" data-game="matching">
+            <img src="./assets/images/animals/animal_cat.png" alt="Animal Matching" />
+            <span class="game-title">Animal Matching</span>
+            <span class="game-sub">Cocokkan gambar &amp; kata</span>
+          </button>
+          <button type="button" class="game-card" data-game="counting">
+            <img src="./assets/images/animals/animal_duck.png" alt="Count the Animals" />
+            <span class="game-title">Count the Animals</span>
+            <span class="game-sub">Hitung hewan 1–10</span>
+          </button>
+          <button type="button" class="game-card" data-game="guessing">
+            <img src="./assets/images/animals/animal_lion.png" alt="Guess the Animal" />
+            <span class="game-title">Guess the Animal</span>
+            <span class="game-sub">Tebak dari suara &amp; petunjuk</span>
+          </button>
+          <button type="button" class="game-card" data-game="memory">
+            <img src="./assets/images/animals/animal_elephant.png" alt="Animal Memory" />
+            <span class="game-title">Animal Memory</span>
+            <span class="game-sub">Cari pasangan kartu</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="screen-level" class="screen" aria-labelledby="level-heading">
+        <div class="screen-header">
+          <button type="button" id="btn-back-menu" class="btn-pill">&larr; Menu</button>
+          <h2 id="level-heading" class="screen-title">Pilih Level</h2>
+        </div>
+        <div id="level-cards" class="level-grid"></div>
+      </section>
+
+      <section id="screen-game" class="screen" aria-live="polite">
+        <div class="game-toolbar">
+          <button type="button" id="btn-exit-game" class="btn-pill">&larr; Level</button>
+          <div id="game-round-indicator" class="round-indicator">Ronde 1/3</div>
+          <button type="button" id="btn-replay-audio" class="btn-pill">&#128266; Ulangi Suara</button>
+        </div>
+        <div id="game-stage" class="game-stage"></div>
+        <div id="game-feedback" class="feedback-banner" role="status" aria-live="polite"></div>
+      </section>
+
+      <section id="screen-reward" class="screen" aria-labelledby="reward-heading">
+        <h2 id="reward-heading" class="screen-title">Ronde Selesai!</h2>
+        <div id="reward-summary" class="reward-card"></div>
+        <div class="reward-actions">
+          <button type="button" id="btn-reward-replay" class="btn-pill">Main Lagi</button>
+          <button type="button" id="btn-reward-menu" class="btn-primary">Kembali ke Menu</button>
+        </div>
+      </section>
+
+      <section id="screen-collection" class="screen" aria-labelledby="collection-heading">
+        <div class="screen-header">
+          <button type="button" id="btn-close-collection" class="btn-pill">&larr; Menu</button>
+          <h2 id="collection-heading" class="screen-title">Koleksi Hewan</h2>
+        </div>
+        <div id="collection-grid" class="collection-grid"></div>
+      </section>
+
+      <section id="screen-progress" class="screen" aria-labelledby="progress-heading">
+        <div class="screen-header">
+          <button type="button" id="btn-close-progress" class="btn-pill">&larr; Menu</button>
+          <h2 id="progress-heading" class="screen-title">Progres &amp; Lencana</h2>
+        </div>
+        <div id="progress-summary" class="progress-summary"></div>
+        <div id="badges-grid" class="badges-grid"></div>
+        <div class="danger-zone">
+          <button type="button" id="btn-reset-progress" class="btn-danger">Reset Progres</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
